@@ -19,6 +19,9 @@ Make sure the following applies:
 * Because fractures randomly pick dimensions to link to, adding/removing a mod that includes a dimension (that is also present in the config under "fracturedimlist") may cause fractures to not link. However, fractures that have never been used before will attempt to relink themselves.
 * If a fracture is somehow removed, the fracture it was linked to will no longer work. This should be impossible to do without commands - if it does happen in survival play, consider reporting it as a bug.
 
+## I placed an Arcane Door or Warded Chest down, and I can't break it!
+To remove the permanently warded objects (which includes everything except the ward focus), sneak and interact (right click) with any caster on the object. **For Arcane Doors, this must be on the bottom of the door.**
+
 ## What does the Impetus Conductor actually do?
 Currently, the Impetus Conductor is only used for opening Dimensional Fractures. As a bonus, as long as it has at least some Impetus stored in it, any casted foci will have it's power slightly increased. This will not consume any Impetus.
 
