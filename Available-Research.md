@@ -5,7 +5,7 @@ This is an overview of all available research in Thaumic Augmentation. Check her
 | Thaumic Augmentation | misc.json | THAUMIC_AUGMENTATION_BASE | Single stage, no requirements | Auto-unlocks when clicked, or when mod is installed if First Steps is already completed |
 | Vis Regenerator | misc.json | VIS_REGENERATOR | 1. Silverwood Leaves + 1 Artifice observation + 1 Alchemy observation + 1 Artifice theory<br>2. New recipes: Vis Regeneration Lattice, Vis Regenerator<br>3. (Addenda, requires Flux (FLUX) research) | N/A |
 | Seal Copier | misc.json | SEAL_COPIER | 1. Blank seal + zombie brain + 1 Golemancy observation + 1 Artifice theory<br>2. New Recipes: Seal Copier | N/A |
-| Boots of the Riftstrider | misc.json | BOOTS_VOID | 1. 1 Infusion observation + 1 Infusion theory + 1 Eldritch theory, gives 2 Warp on completion<br>2. New recipes: Boots of the Riftstrider | N/A |
+| Void Thaumaturge Boots | misc.json | BOOTS_VOID | 1. 1 Infusion observation + 1 Infusion theory + 1 Eldritch theory, gives 2 Warp on completion<br>2. New recipes: Void Thaumaturge Boots | N/A |
 | Control Seal: Secure | misc.json | SEAL_SECURE | 1. 1 Golemancy observation + 1 Golemancy theory<br>2. New recipes: Control Seal: Secure<br>3. (Addenda, requires Biothaumic Mind (MINDBIOTHAUMIC) research) New recipes: Advanced Control Seal: Secure | N/A |
 | Morphic Tool | misc.json | MORPHIC_TOOL | 1. 2 Eldritch observations<br>2. New recipes: Morphic Tool (see note) | The Morphic Tool recipe shown is an example, any items can be substituted for the swords. As of the current released version (1.1.11), this recipe is **not** shown in JEI. |
 | Primal Cutter | misc.json | PRIMAL_CUTTER | 1. 1 Eldritch observation + 1 Eldritch theory<br>2. New recipes: Primal Cutter | N/A |
