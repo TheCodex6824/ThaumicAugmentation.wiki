@@ -21,8 +21,3 @@ Make sure the following applies:
 
 ## I placed an Arcane Door or Warded Chest down, and I can't break it!
 To remove the permanently warded objects (which includes everything except the ward focus), sneak and interact (right click) with any caster on the object. **For Arcane Doors, this must be on the bottom of the door.**
-
-## What does the Impetus Conductor actually do?
-Currently, the Impetus Conductor is only used for opening Dimensional Fractures. As a bonus, as long as it has at least some Impetus stored in it, any casted foci will have it's power slightly increased. This will not consume any Impetus.
-
-The 1.2 update is currently planned to greatly expand Impetus into a proper system, with much more devices that use it.
