@@ -16,6 +16,7 @@ Make sure the following applies:
 ## I tried to enter a Dimensional Fracture, but it's not working...
 * Make sure the fracture is open - use a casting gauntlet with an attached and charged Impetus Conductor augment on the fracture to open it.
 * Make sure the fracture was naturally generated - although it is possible to set up custom fractures with some NBT manipulation, just using /summon to make one won't work.
+    * There is now a command to make linked fractures - `/ta makefracture`
 * Because fractures randomly pick dimensions to link to, adding/removing a mod that includes a dimension (that is also present in the config under "fracturedimlist") may cause fractures to not link. However, fractures that have never been used before will attempt to relink themselves.
 * If a fracture is somehow removed, the fracture it was linked to will no longer work. This should be impossible to do without commands - if it does happen in survival play, consider reporting it as a bug.
 
